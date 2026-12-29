@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Studio Bruna Souza | Lash, Brows e Nails em Ribeirão Preto</title>
+<meta name="description" content="Cada detalhe pensado para despertar sua melhor versão.">
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fff8f6;--card:#fff;--ink:#35101c;--soft:#7a5360;--cereja:#96103a;--acao:#96103a;--onacao:#fff;--rosa:#ffc9d9;--manteiga:#ffe9a6}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#1c080f;--card:#2d101a;--ink:#fff1f3;--soft:#dbb5c0;--acao:#ffc9d9;--onacao:#4a0a1e;--cereja:#760c2e}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 1.05rem/1.65 Figtree,system-ui,sans-serif;padding-bottom:calc(84px + env(safe-area-inset-bottom))}
+h1,h2,h3{font-family:Gloock,Georgia,serif;font-weight:400;line-height:1.05}
+h2{font-size:clamp(2.1rem,5vw,3.4rem);margin-bottom:1.5rem}
+img{display:block;max-width:100%}
+a{color:inherit}
+a:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.wrap{width:min(100% - 2.5rem,1180px);margin:auto}
+.topo{background:var(--cereja);color:#fff4f6;border-radius:0 0 44px 44px}
+header{display:flex;justify-content:space-between;align-items:center;padding:calc(1.2rem + env(safe-area-inset-top)) 0 1.2rem}
+.marca{font:1.35rem Gloock,serif;text-decoration:none}
+nav{display:none;gap:2.2rem}
+nav a{text-decoration:none;font-weight:500}
+.btn{display:inline-block;padding:.95rem 1.6rem;border-radius:99px;background:var(--acao);color:var(--onacao);font-weight:700;text-decoration:none;text-align:center;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.linha{background:none;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+.hero{display:grid;gap:2.5rem;padding:1.5rem 0 4rem;text-align:center}
+.hero h1{font-size:clamp(2.9rem,12vw,6.2rem);margin-bottom:1.2rem}
+.hero p{max-width:34ch;margin:0 auto 1.8rem;color:#ffd9e3;font-size:1.15rem}
+.hero .btn:not(.linha){background:var(--manteiga);color:#4a0a1e}
+.acoes{display:flex;flex-wrap:wrap;gap:.75rem;justify-content:center}
+.unha{width:min(100% - 14px,390px);aspect-ratio:4/5;margin:auto;border-radius:50% 50% 46% 46%/42% 42% 18% 18%;overflow:hidden;background:var(--rosa);box-shadow:14px 14px 0 var(--rosa)}
+.unha img{width:100%;height:100%;object-fit:cover}
+.selos{display:flex;flex-wrap:wrap;justify-content:center;gap:.7rem;list-style:none;padding-top:2.5rem}
+.selos li{background:var(--card);border:1px solid var(--rosa);border-radius:99px;padding:.55rem 1.2rem;font-weight:500}
+section{padding:4rem 0}
+.servicos{display:grid;gap:1rem}
+.esmalte{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;min-height:260px;padding:2rem 1.2rem;border-radius:999px 999px 36px 36px;text-align:center;text-decoration:none;background:var(--rosa);color:#4a0a1e;transition:transform .2s}
+.esmalte:hover{transform:translateY(-8px)}
+.esmalte::before{content:"";position:absolute;top:34px;left:22%;width:14px;height:72px;border-radius:99px;background:#fff;opacity:.6;transform:rotate(24deg)}
+.esmalte:nth-child(2){background:var(--manteiga)}
+.esmalte:nth-child(3){background:#96103a;color:#fff}
+.esmalte h3{font-size:2.4rem}
+.esmalte span{margin-top:1rem;padding:.45rem 1.3rem;border-radius:99px;background:#fff;color:#4a0a1e;font-weight:700}
+.sobre{display:grid;gap:2.5rem;align-items:center}
+.sobre p{margin-bottom:1rem;max-width:58ch}
+.sobre blockquote{margin-top:1.8rem;padding:1.6rem;border-radius:32px 32px 32px 6px;background:var(--rosa);color:#4a0a1e;font:1.35rem/1.4 Gloock,serif}
+.curso{background:var(--manteiga);color:#4a0a1e;border-radius:44px;padding:3rem 1.5rem;text-align:center}
+.curso p{max-width:46ch;margin:0 auto 1.6rem}
+.curso .btn{background:#96103a;color:#fff}
+.local{display:grid;gap:1.5rem}
+address{font-style:normal;color:var(--soft);margin-bottom:1.5rem}
+.local .acoes{justify-content:flex-start}
+iframe{width:100%;height:320px;border:0;border-radius:36px}
+footer{background:var(--cereja);color:#ffd9e3;text-align:center;padding:2.5rem 1rem;font:1.2rem Gloock,serif}
+.barra{position:fixed;inset:auto 0 0;display:flex;gap:.6rem;padding:.75rem 1rem calc(.75rem + env(safe-area-inset-bottom));background:var(--card);box-shadow:0 -6px 24px #35101c26}
+.barra .btn{flex:1;padding:.8rem}
+@media(min-width:600px){.servicos{grid-template-columns:repeat(3,1fr)}.esmalte{min-height:320px}}
+@media(min-width:900px){
+body{padding-bottom:0}
+nav{display:flex}.barra{display:none}
+.hero{grid-template-columns:1.2fr 1fr;align-items:center;text-align:left;padding:2rem 0 5rem}
+.hero p{margin-left:0}.acoes{justify-content:flex-start}
+.sobre{grid-template-columns:1fr 1.2fr;gap:5rem}
+.local{grid-template-columns:1fr 1.3fr;align-items:center}
+iframe{height:420px}
+.curso{padding:4.5rem}
+.esmalte{min-height:400px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="topo">
+<header class="wrap">
+  <a class="marca" href="#inicio">Studio Bruna Souza</a>
+  <nav><a href="#servicos">Serviços</a><a href="#sobre">Sobre mim</a><a href="#cursos">Cursos</a><a href="#local">Onde estamos</a></nav>
+</header>
+<div class="wrap" id="inicio">
+  <div class="hero">
+    <div>
+      <h1>Sua melhor versão, nos detalhes</h1>
+      <p>Cílios, sobrancelhas e unhas em Ribeirão Preto, com atendimento personalizado e um espaço feito para você.</p>
+      <div class="acoes">
+        <a class="btn" href="https://wa.me/5516992564261?text=Ol%C3%A1!%20Quero%20agendar%20um%20hor%C3%A1rio.">Agendar horário</a>
+        <a class="btn linha" href="https://www.instagram.com/studiobrunagsouza/">Instagram</a>
+      </div>
+    </div>
+    <div class="unha"><img src="https://lruybzmikrfouktysnub.supabase.co/storage/v1/object/public/professional-photos/d699082c-a880-4a6c-809e-0bfbba2bf102/cover/7e05dc04-0968-4bbb-b6b2-49240096763c.jpeg" alt="Studio Bruna Souza"></div>
+  </div>
+</div>
+</div>
+
+<main class="wrap">
+  <ul class="selos"><li>Atendimento personalizado</li><li>Técnicas e produtos de qualidade</li><li>Um espaço feito para você</li></ul>
+
+  <section id="servicos">
+    <h2>O que você procura?</h2>
+    <div class="servicos">
+      <a class="esmalte" href="https://wa.me/5516992564261?text=Ol%C3%A1!%20Quero%20agendar%20um%20hor%C3%A1rio."><h3>Lash</h3>Cílios que realçam o olhar<span>Agendar</span></a>
+      <a class="esmalte" href="https://wa.me/5516992564261?text=Ol%C3%A1!%20Quero%20agendar%20um%20hor%C3%A1rio."><h3>Brows</h3>Sobrancelhas que valorizam o rosto<span>Agendar</span></a>
+      <a class="esmalte" href="https://wa.me/5516992564261?text=Ol%C3%A1!%20Quero%20agendar%20um%20hor%C3%A1rio."><h3>Nails</h3>Unhas com técnica e delicadeza<span>Agendar</span></a>
+    </div>
+  </section>
+
+  <section id="sobre" class="sobre">
+    <div class="unha"><img src="https://lruybzmikrfouktysnub.supabase.co/storage/v1/object/public/professional-photos/d699082c-a880-4a6c-809e-0bfbba2bf102/about/e964b696-3454-4690-9d38-b6abab097cc6.jpeg" alt="Bruna Souza" loading="lazy"></div>
+    <div>
+      <h2>Prazer, eu sou a Bruna 💖</h2>
+      <p>Sou profissional Lash, Brows &amp; Nails e Instrutora de Nails, apaixonada por realçar a beleza feminina, transformar a autoestima e compartilhar conhecimento.</p>
+      <p>Meu trabalho une técnica, delicadeza e dedicação, proporcionando um atendimento personalizado que valoriza a beleza e a personalidade de cada mulher.</p>
+      <p>Além dos atendimentos, tenho o prazer de ensinar e inspirar novas profissionais a conquistarem sua independência através do universo das unhas.</p>
+      <blockquote>Minha missão é transformar beleza em confiança e conhecimento em novas oportunidades!</blockquote>
+    </div>
+  </section>
+
+  <section id="cursos" class="curso">
+    <h2>Aprenda e evolua com a gente</h2>
+    <p>Curso de unhas para quem quer conquistar sua independência profissional.</p>
+    <a class="btn" href="https://wa.me/5516992564261?text=Ol%C3%A1!%20Quero%20saber%20sobre%20os%20cursos.">Perguntar sobre os cursos</a>
+  </section>
+
+  <section id="local" class="local">
+    <div>
+      <h2>Onde estamos</h2>
+      <address>Avenida Doutor Marcos Antônio Macário dos Santos, 1120, Sala 3<br>Parque dos Servidores, Ribeirão Preto/SP<br>CEP 14094-216<br><br>WhatsApp: (16) 99256-4261<br>Instagram: @studiobrunagsouza</address>
+      <div class="acoes">
+        <a class="btn" href="https://wa.me/5516992564261?text=Ol%C3%A1!%20Vim%20pelo%20seu%20perfil.">WhatsApp</a>
+        <a class="btn linha" href="https://www.instagram.com/studiobrunagsouza/">Instagram</a>
+      </div>
+    </div>
+    <iframe title="Mapa do Studio Bruna Souza" loading="lazy" src="https://www.google.com/maps?q=Avenida+Doutor+Marcos+Ant%C3%B4nio+Mac%C3%A1rio+dos+Santos,+1120,+Ribeir%C3%A3o+Preto&output=embed"></iframe>
+  </section>
+</main>
+<footer>Studio Bruna Souza<br><a href="https://wa.me/5516992564261?text=Ol%C3%A1!%20Vim%20pelo%20site.">(16) 99256-4261</a><br><a href="https://www.instagram.com/studiobrunagsouza/">@studiobrunagsouza</a></footer>
+<div class="barra">
+  <a class="btn" href="https://wa.me/5516992564261?text=Ol%C3%A1!%20Quero%20agendar%20um%20hor%C3%A1rio.">Agendar horário</a>
+  <a class="btn linha" href="https://wa.me/5516992564261?text=Ol%C3%A1!%20Vim%20pelo%20site.">WhatsApp</a>
+</div>
+</body>
+</html>
